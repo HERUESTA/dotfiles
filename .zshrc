@@ -18,15 +18,6 @@ plugins=(
   copyfile
 )
 
-function ghq-vim() {
-  local dir
-  dir=$(ghq list -p | fzf --prompt='repo > ' --query "$LBUFFER") || return
-  BUFFER="cd ${dir} && vim ."
-  zle accept-line
-}
-zle -N ghq-vim
-bindkey '^]' ghq-vim
-
 # リポジトリへ移動だけする
 function ghq-cd() {
   local dir
