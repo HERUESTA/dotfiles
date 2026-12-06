@@ -1,17 +1,13 @@
-# リンク方法（dotfiles の中で実行）:
-#   ln -sfn "$(git rev-parse --show-toplevel)/ghostty" ~/.config/ghostty
-# ~/.config/ghostty に実体のディレクトリがあるときは、先に退避（mv）してから実行する。
-#
-# Ghostty 本体は Homebrew で入れる: brew install --cask ghostty
-# 変更後は Ghostty で Cmd+Shift+, を押して反映する。
-# cmux もターミナルの描画に Ghostty を使っており、テーマ・フォント・透過はこのファイルから読む。
-
 theme = kokuyo
 font-family = "BIZ UDGothic Bold"
 font-size = 17
-background-opacity = 0.8
-background-blur = 20
-unfocused-split-opacity = 0.7
+# 見た目は「霧」: 強めに透かして深くぼかし、タブはタイトルバーに入れ、分割は操作していない側を暗くする
+macos-titlebar-style = tabs
+window-theme = ghostty
+background-opacity = 0.6
+background-blur = 40
+unfocused-split-opacity = 0.5
+split-divider-color = #1f2a3a
 cursor-opacity = 0.7
 font-thicken
 window-save-state = always
