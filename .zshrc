@@ -1,6 +1,6 @@
 export ZSH="$HOME/.oh-my-zsh"
 
-export EDITOR="nvim"
+export EDITOR="vim"
 
 ZSH_THEME="eastwood"
 
@@ -12,14 +12,14 @@ plugins=(
   copyfile
 )
 
-function ghq-nvim() {
+function ghq-vim() {
   local dir
   dir=$(ghq list -p | fzf --prompt='repo > ' --query "$LBUFFER") || return
-  BUFFER="cd ${dir} && nvim ."
+  BUFFER="cd ${dir} && vim ."
   zle accept-line
 }
-zle -N ghq-nvim
-bindkey '^]' ghq-nvim
+zle -N ghq-vim
+bindkey '^]' ghq-vim
 
 # リポジトリへ移動だけする
 function ghq-cd() {
@@ -38,7 +38,6 @@ PROMPT='$(git_custom_status)%{$fg[cyan]%}[%1~]%{$reset_color%}%B$%b '
 # 右端の rbenv のバージョン表示（eastwood が出す）を消す
 unset RPS1
 
-alias vi="nvim"
 
 . "$HOME/.local/bin/env"
 export NODE_PATH="$(npm root -g)"
