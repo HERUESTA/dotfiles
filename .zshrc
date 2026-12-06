@@ -15,7 +15,6 @@ plugins=(
   you-should-use
   docker
   docker-compose
-  copyfile
 )
 
 # リポジトリへ移動だけする
