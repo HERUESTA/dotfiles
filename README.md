@@ -17,7 +17,9 @@
 
 ### skill 一覧
 
-まだない。
+| skill | 使うとき |
+|---|---|
+| [commit-push](.claude/skills/commit-push) | 変更をコミットして push するとき。`/commit-push` で、変更内容から [gitmoji](.claude/skills/commit-push/gitmoji.md) 形式のメッセージを作り、コミットして push する |
 
 ## cmux のサイドバー
 
