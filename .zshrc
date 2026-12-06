@@ -2,6 +2,12 @@ export ZSH="$HOME/.oh-my-zsh"
 
 export EDITOR="vim"
 
+# cmux / Ghostty から ssh したときの xterm-ghostty エラー対策
+# （接続先に Ghostty の terminfo がないと clear・top・vim などが動かないため、どこにでもある xterm-256color を名乗る）
+if [[ "$TERM_PROGRAM" == "ghostty" ]]; then
+  export TERM=xterm-256color
+fi
+
 ZSH_THEME="eastwood"
 
 plugins=(
