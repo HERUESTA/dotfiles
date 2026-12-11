@@ -1,16 +1,28 @@
-theme = kokuyo
-font-family = "BIZ UDGothic Bold"
-font-size = 17
-# 見た目は「霧」: 強めに透かして深くぼかし、タブはタイトルバーに入れ、分割は操作していない側を暗くする
+# リンク方法: ghostty/ ディレクトリごと ~/.config/ghostty にリンクして使う。
+#
+# 見た目は WezTerm（wezterm/wezterm.lua）に合わせている。
+# 前の「霧」（自作テーマ kokuyo）の見た目に戻したいときは、git の履歴からこのファイルを戻す。
+
+theme = wezterm
+# フォントは指定しない（Ghostty も WezTerm も標準は JetBrains Mono）
+font-size = 20
+
+# 背景を少し透かしてぼかす
+background-opacity = 0.85
+background-blur = 20
+
+# タブをタイトルバーに入れて、背景と同じ色にする。
+# WezTerm の色付きの矢印型タブは、macOS 標準のタブを使う Ghostty では作れない
 macos-titlebar-style = tabs
-window-theme = ghostty
-background-opacity = 0.6
-background-blur = 40
-unfocused-split-opacity = 0.5
-split-divider-color = #1f2a3a
-cursor-opacity = 0.7
-font-thicken
+
+# カーソルは点滅しない四角（WezTerm の SteadyBlock 相当）。
+# プロンプトで細い棒に変わらないよう、シェル連携のカーソル変更を切る。
+# タブのタイトルは .zshrc で今いるディレクトリの名前だけにしているので、
+# シェル連携がタイトルを親ディレクトリ付きで上書きしないよう切る
+cursor-style = block
+cursor-style-blink = false
+shell-integration-features = no-cursor,no-title
+
+split-divider-color = #444444
+
 window-save-state = always
-window-padding-x = 2
-window-padding-y = 2
-window-padding-balance = true

@@ -33,6 +33,9 @@ source $ZSH/oh-my-zsh.sh
 PROMPT='$(git_custom_status)%{$fg[cyan]%}[%1~]%{$reset_color%}%B$%b '
 # 右端の rbenv のバージョン表示（eastwood が出す）を消す
 unset RPS1
+# タブ・ウィンドウのタイトルも今いるディレクトリの名前だけにする（oh-my-zsh の標準はユーザー名@ホスト名:フルパス）
+ZSH_THEME_TERM_TAB_TITLE_IDLE="%1~"
+ZSH_THEME_TERM_TITLE_IDLE="%1~"
 
 
 . "$HOME/.local/bin/env"
