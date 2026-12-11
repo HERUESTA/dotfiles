@@ -11,15 +11,17 @@ font-size = 13
 background-opacity = 0.85
 background-blur = 20
 
-# タイトルバーを出さない（WezTerm の window_decorations = "RESIZE" 相当）。
-# ウィンドウを動かすときは option を押しながら枠をドラッグする
-macos-titlebar-style = hidden
+# タブをタイトルバーに入れて、背景と同じ色にする。
+# WezTerm の色付きの矢印型タブは、macOS 標準のタブを使う Ghostty では作れない
+macos-titlebar-style = tabs
 
 # カーソルは点滅しない四角（WezTerm の SteadyBlock 相当）。
-# プロンプトで細い棒に変わらないよう、シェル連携のカーソル変更を切る
+# プロンプトで細い棒に変わらないよう、シェル連携のカーソル変更を切る。
+# タブのタイトルは .zshrc で今いるディレクトリの名前だけにしているので、
+# シェル連携がタイトルを親ディレクトリ付きで上書きしないよう切る
 cursor-style = block
 cursor-style-blink = false
-shell-integration-features = no-cursor
+shell-integration-features = no-cursor,no-title
 
 split-divider-color = #444444
 
