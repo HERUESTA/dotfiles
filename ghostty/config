@@ -5,7 +5,7 @@
 
 theme = wezterm
 # フォントは指定しない（Ghostty も WezTerm も標準は JetBrains Mono）
-font-size = 13
+font-size = 20
 
 # 背景を少し透かしてぼかす
 background-opacity = 0.85
