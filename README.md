@@ -22,6 +22,10 @@
 | [commit-push](.claude/skills/commit-push) | 変更をコミットして push するとき。`/commit-push` で、変更内容から [gitmoji](.claude/skills/commit-push/gitmoji.md) 形式のメッセージを作り、コミットして push する |
 | [commit-diff](.claude/skills/commit-diff) | コミットごとの差分を見たいとき。`/commit-diff` で最新のコミットの差分を見せる。`/commit-diff 1つ前` のように日本語で前のコミットを、`/commit-diff 一覧` でコミットの一覧を見られる。一覧の番号やコミットIDでも指定できる |
 
+## Claude Code のステータスライン
+
+[claude/statusline.sh](claude/statusline.sh) で、モデル名とコンテキストの使用量（例: `Opus 5.5 · ctx 23% (46k/200k)`）を常に表示する。リンク方法と `~/.claude/settings.json` に書く内容はファイル先頭のコメントにある。Orca のペインでは、Orca のステータスライン連携もそのまま動く。
+
 ## cmux のサイドバー
 
 カスタムサイドバーは `cmux/sidebars/` に置いている。`cmux/` ごと `~/.config/cmux` にリンクしているため、追加のリンクは不要で、`git pull` すれば cmux のサイドバー切り替えボタンの右クリックメニューに出る。ファイルを保存するとその場で再読み込みされる。
