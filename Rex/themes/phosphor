@@ -1,0 +1,36 @@
+# phosphor: 真っ黒の地に灰色の文字、緑のカーソル（Rex のデザイン案 C）
+# ghostty/themes/wezterm を元に、カーソルだけ明るい緑にしたもの。
+#
+# 使い方: Rex/ ディレクトリごと ~/.config/rex にリンクしているので、追加のリンクは不要。
+# Rex のコマンドパレット（shift+cmd+p）の「Import Theme File」で、このファイルを読み込む。
+# 書き方は Ghostty のテーマと同じ。
+
+background = #000000
+foreground = #b2b2b2
+
+cursor-color = #6bd968
+cursor-text = #000000
+
+# WezTerm は選択範囲に半透明の紫を重ねて文字色は変えない。黒背景に重ねた色で近づける
+selection-background = #40334d
+selection-foreground = cell-foreground
+
+# 通常色: 黒・赤・緑・黄・青・紫・シアン・白
+palette = 0=#000000
+palette = 1=#cc5555
+palette = 2=#55cc55
+palette = 3=#cdcd55
+palette = 4=#5455cb
+palette = 5=#cc55cc
+palette = 6=#7acaca
+palette = 7=#cccccc
+
+# 明るい色: 同じ並びで一段明るくしたもの
+palette = 8=#555555
+palette = 9=#ff5555
+palette = 10=#55ff55
+palette = 11=#ffff55
+palette = 12=#5555ff
+palette = 13=#ff55ff
+palette = 14=#55ffff
+palette = 15=#ffffff
