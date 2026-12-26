@@ -20,6 +20,7 @@
 | skill | 使うとき |
 |---|---|
 | [commit-push](.claude/skills/commit-push) | 変更をコミットして push するとき。`/commit-push` で、変更内容から [gitmoji](.claude/skills/commit-push/gitmoji.md) 形式のメッセージを作り、コミットして push する |
+| [commit-diff](.claude/skills/commit-diff) | コミットごとの差分を見たいとき。`/commit-diff` で最新のコミットの差分を見せる。`/commit-diff 1つ前` のように日本語で前のコミットを、`/commit-diff 一覧` でコミットの一覧を見られる。一覧の番号やコミットIDでも指定できる |
 
 ## cmux のサイドバー
 
