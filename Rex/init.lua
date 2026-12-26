@@ -5,6 +5,8 @@
 -- Keys identical to Rex defaults are not repeated here.
 -- cmd+d / cmd+w: Ghostty-standard behaviour (split right / close pane) = Rex default, by the user's choice.
 
+-- コマンドパレットを開く
+rex.bind("shift+cmd+p", "client.palette.toggle")
 -- WezTerm keybinds.lua:25 SplitVertical
 rex.bind("shift+cmd+i", "pane.split", { direction = "down" })
 -- WezTerm keybinds.lua:49 SendKey "\n" (LF, the byte ctrl+j sends)
