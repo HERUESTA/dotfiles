@@ -10,6 +10,9 @@ rex.bind("shift+cmd+p", "client.palette.toggle")
 -- セッション（cmux のワークスペース）を切り替える。cmux の既定 nextSidebarTab / prevSidebarTab と同じキー
 rex.bind("ctrl+cmd+]", "session.next")
 rex.bind("ctrl+cmd+[", "session.previous")
+-- タブを開く / 閉じる
+rex.bind("shift+cmd+t", "client.tab.new")
+rex.bind("shift+cmd+w", "client.tab.close")
 -- WezTerm keybinds.lua:25 SplitVertical
 rex.bind("shift+cmd+i", "pane.split", { direction = "down" })
 -- WezTerm keybinds.lua:49 SendKey "\n" (LF, the byte ctrl+j sends)
